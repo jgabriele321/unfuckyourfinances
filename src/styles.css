@@ -1,0 +1,287 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap");
+
+:root {
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #131a21;
+  background-color: #f7f3ee;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1200px 800px at 10% 0%, #fff7e8 0%, #f3efe9 50%, #ece6dc 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  padding: 24px;
+}
+
+button,
+select,
+input[type="file"] {
+  font-family: inherit;
+}
+
+button {
+  border-radius: 10px;
+  border: 1px solid #1c242c;
+  background: #1c242c;
+  color: #fff8ef;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+select,
+input[type="file"],
+input[type="text"],
+input[type="password"] {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d6cabb;
+  background: #fffdf9;
+}
+
+table th,
+table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #f0e7da;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.dropzone {
+  border: 2px dashed #d6cabb;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  background: #fffaf3;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.dropzone.dragging {
+  border-color: #ffb84c;
+  background: #fff2dc;
+}
+
+.toast-stack {
+  position: sticky;
+  top: 12px;
+  display: grid;
+  gap: 8px;
+  z-index: 10;
+}
+
+.toast {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #eadfce;
+  background: #fffdf9;
+  box-shadow: 0 6px 14px rgba(20, 25, 32, 0.08);
+}
+
+.toast.success {
+  border-color: #c4e2c4;
+  background: #f1fbf1;
+}
+
+.toast.error {
+  border-color: #f2b6aa;
+  background: #fff1ee;
+}
+
+.toast.info {
+  border-color: #f4d6a8;
+  background: #fff6e9;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #f0e7da;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #1c242c;
+  transition: width 0.2s ease;
+}
+
+.tx-table {
+  padding: 16px;
+}
+
+.tx-grid {
+  display: grid;
+  grid-template-columns: 36px 90px 1.2fr 110px 140px 150px 120px 160px 180px 120px;
+  gap: 12px;
+  align-items: center;
+}
+
+.tx-header {
+  font-weight: 600;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0e7da;
+  margin-bottom: 8px;
+}
+
+.tx-row {
+  padding: 8px 0;
+  border-bottom: 1px solid #f6eee3;
+}
+
+.tx-row input[type="text"] {
+  width: 100%;
+}
+
+.tx-list {
+  height: 520px;
+}
+
+.tx-flags {
+  display: grid;
+  gap: 4px;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 24px;
+  border-right: 1px solid #e2d9cc;
+  background: #f8f4ee;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  font-size: 20px;
+}
+
+.nav {
+  display: grid;
+  gap: 8px;
+}
+
+.nav a {
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #1c242c;
+  font-weight: 600;
+  background: transparent;
+}
+
+.nav a.active {
+  background: #ffdfb6;
+  border: 1px solid #f4c991;
+}
+
+.page-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.page-subtitle {
+  color: #4a5a67;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #eadfce;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(20, 25, 32, 0.06);
+}
+
+.truth-grid .truth-tile {
+  background: linear-gradient(135deg, #fff6e8 0%, #fff 60%);
+  border: 1px solid #f2d6af;
+}
+
+.motivation p {
+  margin: 0 0 8px;
+  color: #2c3844;
+}
+
+.motivation p:last-child {
+  margin-bottom: 0;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #e2d9cc;
+  }
+
+  .nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
